@@ -1,20 +1,20 @@
 {
- "fetched": "2026-11-29",
+ "fetched": "2026-11-30",
  "n_polls": 8,
  "polls": {
-  "arthaud": 0.44,
-  "melenchon": 16.38,
+  "arthaud": 0.5,
+  "melenchon": 16.94,
   "roussel": 1.75,
   "tondelier": 2.44,
-  "glucksmann": 10.19,
-  "attal": 4.19,
-  "philippe": 9.38,
-  "villepin": 1.44,
-  "retailleau": 4.81,
-  "lisnard": 7.94,
-  "dupont-aignan": 1.62,
-  "le pen": 32.0,
-  "zemmour": 3.0
+  "glucksmann": 9.94,
+  "attal": 3.88,
+  "philippe": 8.78,
+  "villepin": 1.62,
+  "retailleau": 4.84,
+  "lisnard": 8.5,
+  "dupont-aignan": 1.78,
+  "le pen": 31.59,
+  "zemmour": 2.91
  },
  "n": {
   "arthaud": 8,
@@ -36,6 +36,10 @@
   {
    "sondeur": "OpinonWay",
    "date": "25-26 novembre"
+  },
+  {
+   "sondeur": "Cluster 17",
+   "date": "24-26 novembre"
   },
   {
    "sondeur": "Harris",
@@ -60,10 +64,6 @@
   {
    "sondeur": "YouGov[d]",
    "date": "12-15 octobre"
-  },
-  {
-   "sondeur": "Ifop",
-   "date": "12-14 octobre"
   }
  ],
  "duels": [
@@ -198,10 +198,6 @@
    "t": "Olivier Faure est réélu premier secrétaire du Parti socialiste (6 juin 2025)."
   },
   {
-   "d": "2025-07-02",
-   "t": "L'Après, Debout !, Les Écologistes, Génération.s et le Parti socialiste lancent le Front populaire 2027 (2 juillet 2025)."
-  },
-  {
    "d": "2025-09-08",
    "t": "Le gouvernement Bayrou tombe après la non-confiance de l'Assemblée Nationale (8 septembre 2025)."
   },
@@ -220,10 +216,6 @@
   {
    "d": "2025-10-22",
    "t": "Marine Tondelier annonce sa candidature à l'élection présidentielle de 2027 dans le cadre d'une primaire à gauche (22 octobre 2025)."
-  },
-  {
-   "d": "2025-11-15",
-   "t": "Le Front Populaire 2027 annonce l'organisation d'une primaire prévue le 11 octobre 2026 (15 novembre 2025)."
   },
   {
    "d": "2025-12-08",
@@ -283,7 +275,7 @@
   },
   {
    "d": "2026-11-20",
-   "t": "Dominique de Villepin, président de La France Humaniste, officialise sa candidature (20 novembre 2026)."
+   "t": "Dominique de Villepin, président de La France humaniste, officialise sa candidature (20 novembre 2026)."
   },
   {
    "d": "2026-11-21",
