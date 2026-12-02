@@ -1,20 +1,20 @@
 {
- "fetched": "2026-11-30",
+ "fetched": "2026-12-02",
  "n_polls": 8,
  "polls": {
-  "arthaud": 0.5,
-  "melenchon": 16.94,
-  "roussel": 1.75,
-  "tondelier": 2.44,
-  "glucksmann": 9.94,
-  "attal": 3.88,
+  "arthaud": 0.56,
+  "melenchon": 17.47,
+  "roussel": 1.72,
+  "tondelier": 2.06,
+  "glucksmann": 9.44,
+  "attal": 3.53,
   "philippe": 8.78,
-  "villepin": 1.62,
-  "retailleau": 4.84,
-  "lisnard": 8.5,
-  "dupont-aignan": 1.78,
-  "le pen": 31.59,
-  "zemmour": 2.91
+  "villepin": 1.75,
+  "retailleau": 4.59,
+  "lisnard": 9.88,
+  "dupont-aignan": 1.72,
+  "le pen": 31.53,
+  "zemmour": 2.66
  },
  "n": {
   "arthaud": 8,
@@ -34,7 +34,11 @@
  "method": "hypothèse de casting commune à tous les sondages retenus",
  "used": [
   {
-   "sondeur": "OpinonWay",
+   "sondeur": "Ifop",
+   "date": "27-30 novembre"
+  },
+  {
+   "sondeur": "OpinionWay",
    "date": "25-26 novembre"
   },
   {
@@ -50,7 +54,7 @@
    "date": "12-17 novembre"
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop[e]",
    "date": "13-16 novembre"
   },
   {
@@ -60,28 +64,24 @@
   {
    "sondeur": "Ifop",
    "date": "17-19 octobre"
-  },
-  {
-   "sondeur": "YouGov[d]",
-   "date": "12-15 octobre"
   }
  ],
  "duels": [
   {
    "a": "attal",
    "b": "le pen",
-   "va": 43.8,
-   "vb": 56.2,
+   "va": 43.0,
+   "vb": 57.0,
    "n": 5,
-   "last": "YouGov 12-17 novembre 2026"
+   "last": "Ifop 27-30 novembre 2026"
   },
   {
    "a": "glucksmann",
    "b": "le pen",
-   "va": 42.2,
-   "vb": 57.8,
+   "va": 42.4,
+   "vb": 57.6,
    "n": 5,
-   "last": "OpinonWay 25-26 novembre 2026"
+   "last": "Ifop 27-30 novembre 2026"
   },
   {
    "a": "hollande",
@@ -94,10 +94,10 @@
   {
    "a": "lisnard",
    "b": "le pen",
-   "va": 45.0,
-   "vb": 55.0,
-   "n": 1,
-   "last": "OpinonWay 25-26 novembre 2026"
+   "va": 46.0,
+   "vb": 54.0,
+   "n": 2,
+   "last": "Ifop 27-30 novembre 2026"
   },
   {
    "a": "melenchon",
@@ -105,23 +105,23 @@
    "va": 33.3,
    "vb": 66.7,
    "n": 5,
-   "last": "OpinonWay 25-26 novembre 2026"
+   "last": "Ifop 27-30 novembre 2026"
   },
   {
    "a": "philippe",
    "b": "le pen",
-   "va": 43.6,
-   "vb": 56.4,
+   "va": 43.8,
+   "vb": 56.2,
    "n": 5,
-   "last": "OpinonWay 25-26 novembre 2026"
+   "last": "Ifop 27-30 novembre 2026"
   },
   {
    "a": "retailleau",
    "b": "le pen",
-   "va": 43.0,
-   "vb": 57.0,
-   "n": 3,
-   "last": "Ifop 24-25 août 2026"
+   "va": 42.0,
+   "vb": 58.0,
+   "n": 4,
+   "last": "Ifop 27-30 novembre 2026"
   },
   {
    "a": "melenchon",
@@ -280,10 +280,6 @@
   {
    "d": "2026-11-21",
    "t": "François Ruffin, président de Debout ! (D!), retire sa candidature (21 novembre 2026)."
-  },
-  {
-   "d": "2026-11-21",
-   "t": "François Ruffin retire sa candidature (21 novembre 2026)."
   }
  ]
 }
