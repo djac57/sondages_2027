@@ -1,20 +1,20 @@
 {
- "fetched": "2026-12-04",
+ "fetched": "2026-12-05",
  "n_polls": 8,
  "polls": {
-  "arthaud": 0.56,
-  "melenchon": 17.47,
-  "roussel": 1.72,
-  "tondelier": 2.12,
-  "glucksmann": 9.44,
-  "attal": 3.59,
-  "philippe": 8.72,
-  "villepin": 1.81,
-  "retailleau": 4.59,
-  "lisnard": 9.81,
-  "dupont-aignan": 1.66,
-  "le pen": 31.53,
-  "zemmour": 2.66
+  "arthaud": 0.69,
+  "melenchon": 17.72,
+  "roussel": 1.59,
+  "tondelier": 1.94,
+  "glucksmann": 9.06,
+  "attal": 3.72,
+  "philippe": 7.97,
+  "villepin": 1.88,
+  "retailleau": 4.41,
+  "lisnard": 11.12,
+  "dupont-aignan": 1.59,
+  "le pen": 31.16,
+  "zemmour": 2.91
  },
  "n": {
   "arthaud": 8,
@@ -33,6 +33,10 @@
  },
  "method": "hypothèse de casting commune à tous les sondages retenus",
  "used": [
+  {
+   "sondeur": "Harris",
+   "date": "2-3 décembre"
+  },
   {
    "sondeur": "Ifop",
    "date": "27-30 novembre"
@@ -60,10 +64,6 @@
   {
    "sondeur": "Cluster17",
    "date": "9-10 novembre"
-  },
-  {
-   "sondeur": "Ifop",
-   "date": "17-19 octobre"
   }
  ],
  "duels": [
@@ -94,18 +94,18 @@
   {
    "a": "lisnard",
    "b": "le pen",
-   "va": 46.0,
-   "vb": 54.0,
-   "n": 2,
-   "last": "Ifop 27-30 novembre 2026"
+   "va": 47.3,
+   "vb": 52.7,
+   "n": 3,
+   "last": "Harris 2-3 décembre"
   },
   {
    "a": "melenchon",
    "b": "le pen",
-   "va": 33.3,
-   "vb": 66.7,
+   "va": 33.2,
+   "vb": 66.8,
    "n": 5,
-   "last": "Ifop 27-30 novembre 2026"
+   "last": "Harris 2-3 décembre"
   },
   {
    "a": "philippe",
