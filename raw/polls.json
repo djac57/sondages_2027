@@ -1,20 +1,20 @@
 {
- "fetched": "2026-12-06",
+ "fetched": "2026-12-07",
  "n_polls": 8,
  "polls": {
   "arthaud": 0.69,
-  "melenchon": 17.72,
-  "roussel": 1.59,
-  "tondelier": 1.94,
-  "glucksmann": 9.06,
-  "attal": 3.72,
-  "philippe": 7.97,
-  "villepin": 1.88,
-  "retailleau": 4.41,
-  "lisnard": 11.12,
+  "melenchon": 17.53,
+  "roussel": 1.66,
+  "tondelier": 2.12,
+  "glucksmann": 9.44,
+  "attal": 3.84,
+  "philippe": 7.91,
+  "villepin": 2.06,
+  "retailleau": 4.16,
+  "lisnard": 11.81,
   "dupont-aignan": 1.59,
-  "le pen": 31.16,
-  "zemmour": 2.91
+  "le pen": 31.47,
+  "zemmour": 3.03
  },
  "n": {
   "arthaud": 8,
@@ -36,6 +36,10 @@
   {
    "sondeur": "Harris",
    "date": "2-3 décembre"
+  },
+  {
+   "sondeur": "Ipsos",
+   "date": "26 novembre - 3 décembre"
   },
   {
    "sondeur": "Ifop",
@@ -60,10 +64,6 @@
   {
    "sondeur": "Ifop[e]",
    "date": "13-16 novembre"
-  },
-  {
-   "sondeur": "Cluster17",
-   "date": "9-10 novembre"
   }
  ],
  "duels": [
