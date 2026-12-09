@@ -1,17 +1,20 @@
 {
- "fetched": "2026-12-08",
+ "fetched": "2026-12-09",
  "n_polls": 8,
  "polls": {
-  "arthaud": 0.75,
-  "melenchon": 18.17,
-  "roussel": 1.65,
-  "tondelier": 2.11,
-  "glucksmann": 10.17,
-  "philippe": 8.46,
-  "lisnard": 13.5,
-  "dupont-aignan": 1.69,
-  "le pen": 31.57,
-  "zemmour": 3.12
+  "arthaud": 0.81,
+  "melenchon": 17.59,
+  "roussel": 1.66,
+  "tondelier": 1.88,
+  "glucksmann": 9.31,
+  "attal": 3.72,
+  "philippe": 7.66,
+  "villepin": 2.0,
+  "retailleau": 4.41,
+  "lisnard": 11.56,
+  "dupont-aignan": 1.59,
+  "le pen": 31.28,
+  "zemmour": 2.91
  },
  "n": {
   "arthaud": 8,
@@ -19,7 +22,10 @@
   "roussel": 8,
   "tondelier": 8,
   "glucksmann": 8,
+  "attal": 8,
   "philippe": 8,
+  "villepin": 8,
+  "retailleau": 8,
   "lisnard": 8,
   "dupont-aignan": 8,
   "le pen": 8,
@@ -28,36 +34,36 @@
  "method": "hypothèse de casting commune à tous les sondages retenus",
  "used": [
   {
-   "sondeur": "Odoxa",
+   "sondeur": "Harris pour M6, RTL et L'Express",
    "date": "2-3 décembre"
   },
   {
-   "sondeur": "Harris",
-   "date": "2-3 décembre"
-  },
-  {
-   "sondeur": "Ipsos",
-   "date": "26 novembre - 3 décembre"
-  },
-  {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI, Le Figaro et Sud Radio",
    "date": "27-30 novembre"
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour RCF et La Vie",
    "date": "25-26 novembre"
   },
   {
-   "sondeur": "Cluster 17",
+   "sondeur": "OpinionWay pour CNews",
+   "date": "25-26 novembre"
+  },
+  {
+   "sondeur": "Cluster 17 pour Politico",
    "date": "24-26 novembre"
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6, RTL et L'Express",
    "date": "18-19 novembre"
   },
   {
-   "sondeur": "YouGov[d]",
+   "sondeur": "YouGov pour Le HuffPost",
    "date": "12-17 novembre"
+  },
+  {
+   "sondeur": "Cluster17 pour Politico",
+   "date": "9-10 novembre"
   }
  ],
  "duels": [
@@ -217,7 +223,7 @@
   },
   {
    "d": "2026-03-31",
-   "t": "David Lisnard, quitte Les Républicains (LR) et se déclare candidat pour Nouvelle Énergie (NE) (31 mars 2026)."
+   "t": "David Lisnard quitte Les Républicains (LR) et se déclare candidat pour Nouvelle Énergie (NE) (31 mars 2026)."
   },
   {
    "d": "2026-04-19",
