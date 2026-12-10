@@ -1,70 +1,70 @@
 {
- "fetched": "2026-12-09",
- "volume": 199510140.585528,
+ "fetched": "2026-12-10",
+ "volume": 201276774.893961,
  "candidates": {
   "le pen": {
-   "mkt": 37.85,
-   "d30": -7.4
+   "mkt": 37.95,
+   "d30": null
   },
   "bardella": {
-   "mkt": 1.45,
-   "d30": -0.5
+   "mkt": 2.25,
+   "d30": null
   },
   "zemmour": {
    "mkt": 0.15,
-   "d30": -0.1
+   "d30": null
   },
   "philippe": {
-   "mkt": 1.6,
-   "d30": -7.9
+   "mkt": 1.8,
+   "d30": null
   },
   "lisnard": {
-   "mkt": 39.25,
-   "d30": 25.3
+   "mkt": 35.15,
+   "d30": null
   },
   "attal": {
    "mkt": 0.25,
-   "d30": -0.2
+   "d30": null
   },
   "retailleau": {
-   "mkt": 0.05,
-   "d30": -1.1
+   "mkt": 0.1,
+   "d30": null
   },
   "hollande": {
-   "mkt": 4.4,
-   "d30": 2.65
+   "mkt": 4.55,
+   "d30": null
   },
   "glucksmann": {
-   "mkt": 1.55,
-   "d30": -0.8
+   "mkt": 1.6,
+   "d30": null
   },
   "melenchon": {
-   "mkt": 10.5,
-   "d30": -3.0
+   "mkt": 10.0,
+   "d30": null
   },
   "tondelier": {
    "mkt": 0.05,
-   "d30": 0.0
+   "d30": null
   },
   "roussel": {
    "mkt": 0.05,
-   "d30": 0.0
+   "d30": null
   },
   "villepin": {
-   "mkt": 1.25,
-   "d30": -0.6
+   "mkt": 1.45,
+   "d30": null
   },
   "dupont-aignan": {
    "mkt": 0.05,
-   "d30": 0.0
+   "d30": null
   },
   "baroin": {
    "mkt": 0.05,
-   "d30": -0.1
+   "d30": null
   },
   "lagarde": {
-   "mkt": 0.45,
-   "d30": -5.4
+   "mkt": 0.5,
+   "d30": null
   }
  }
 }

@@ -1,20 +1,20 @@
 {
- "fetched": "2026-12-09",
+ "fetched": "2026-12-10",
  "n_polls": 8,
  "polls": {
-  "arthaud": 0.81,
-  "melenchon": 17.59,
-  "roussel": 1.66,
-  "tondelier": 1.88,
-  "glucksmann": 9.31,
-  "attal": 3.72,
-  "philippe": 7.66,
-  "villepin": 2.0,
-  "retailleau": 4.41,
-  "lisnard": 11.56,
-  "dupont-aignan": 1.59,
-  "le pen": 31.28,
-  "zemmour": 2.91
+  "arthaud": 0.75,
+  "melenchon": 17.47,
+  "roussel": 1.72,
+  "tondelier": 1.94,
+  "glucksmann": 9.56,
+  "attal": 3.84,
+  "philippe": 7.53,
+  "villepin": 2.06,
+  "retailleau": 4.03,
+  "lisnard": 12.69,
+  "dupont-aignan": 1.53,
+  "le pen": 31.78,
+  "zemmour": 3.03
  },
  "n": {
   "arthaud": 8,
@@ -33,6 +33,10 @@
  },
  "method": "hypothèse de casting commune à tous les sondages retenus",
  "used": [
+  {
+   "sondeur": "Ifop pour LCI et Sud Radio",
+   "date": "7-9 décembre"
+  },
   {
    "sondeur": "Harris pour M6, RTL et L'Express",
    "date": "2-3 décembre"
@@ -60,10 +64,6 @@
   {
    "sondeur": "YouGov pour Le HuffPost",
    "date": "12-17 novembre"
-  },
-  {
-   "sondeur": "Cluster17 pour Politico",
-   "date": "9-10 novembre"
   }
  ],
  "duels": [
@@ -78,10 +78,10 @@
   {
    "a": "glucksmann",
    "b": "le pen",
-   "va": 43.2,
-   "vb": 56.8,
+   "va": 43.0,
+   "vb": 57.0,
    "n": 5,
-   "last": "Odoxa 2-3 décembre 2026"
+   "last": "Ifop 7-9 décembre 2026"
   },
   {
    "a": "hollande",
@@ -94,26 +94,26 @@
   {
    "a": "lisnard",
    "b": "le pen",
-   "va": 48.8,
-   "vb": 51.2,
-   "n": 4,
-   "last": "Odoxa 2-3 décembre 2026"
+   "va": 49.0,
+   "vb": 51.0,
+   "n": 5,
+   "last": "Ifop 7-9 décembre 2026"
   },
   {
    "a": "melenchon",
    "b": "le pen",
-   "va": 33.0,
-   "vb": 67.0,
+   "va": 32.6,
+   "vb": 67.4,
    "n": 5,
-   "last": "Odoxa 2-3 décembre 2026"
+   "last": "Ifop 7-9 décembre 2026"
   },
   {
    "a": "philippe",
    "b": "le pen",
-   "va": 44.3,
-   "vb": 55.7,
+   "va": 43.9,
+   "vb": 56.1,
    "n": 5,
-   "last": "Odoxa 2-3 décembre 2026"
+   "last": "Ifop 7-9 décembre 2026"
   },
   {
    "a": "retailleau",
