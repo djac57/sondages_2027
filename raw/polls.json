@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-12",
+ "fetched": "2026-12-13",
  "n_polls": 8,
  "polls": {
   "arthaud": 0.75,
@@ -280,6 +280,10 @@
   {
    "d": "2026-11-21",
    "t": "François Ruffin, président de Debout ! (D!), retire sa candidature (21 novembre 2026)."
+  },
+  {
+   "d": "2026-12-13",
+   "t": "Marine Tondelier, secrétaire nationale des Écologistes (LE), retire sa candidature et se rallie à Jean-Luc Mélenchon, à la suite de l'approbation de l'accord avec la France insoumise (LFI) par les militants écologistes (13 décembre 2026)."
   }
  ]
 }
