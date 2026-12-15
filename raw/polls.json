@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-13",
+ "fetched": "2026-12-15",
  "n_polls": 8,
  "polls": {
   "arthaud": 0.75,
@@ -73,15 +73,15 @@
    "va": 43.0,
    "vb": 57.0,
    "n": 5,
-   "last": "Ifop 27-30 novembre 2026"
+   "last": "Ifop pour LCI, Le Figaro et Sud Radio 27-30 novembre 2026"
   },
   {
    "a": "glucksmann",
    "b": "le pen",
-   "va": 43.4,
-   "vb": 56.6,
+   "va": 42.6,
+   "vb": 57.4,
    "n": 5,
-   "last": "Elabe 10-11 décembre 2026"
+   "last": "Elabe pour BFM TV et La Tribune Dimanche 10-11 décembre 2026"
   },
   {
    "a": "hollande",
@@ -89,31 +89,31 @@
    "va": 44.0,
    "vb": 56.0,
    "n": 4,
-   "last": "Ifop 17-19 octobre 2026"
+   "last": "Ifop pour LCI, Le Figaro et Sud Radio 17-19 octobre 2026"
   },
   {
    "a": "lisnard",
    "b": "le pen",
-   "va": 50.1,
-   "vb": 49.9,
+   "va": 48.5,
+   "vb": 51.5,
    "n": 5,
-   "last": "Elabe 10-11 décembre 2026"
+   "last": "Elabe pour BFM TV et La Tribune Dimanche 10-11 décembre 2026"
   },
   {
    "a": "melenchon",
    "b": "le pen",
-   "va": 32.9,
-   "vb": 67.1,
+   "va": 31.9,
+   "vb": 68.1,
    "n": 5,
-   "last": "Elabe 10-11 décembre 2026"
+   "last": "Elabe pour BFM TV et La Tribune Dimanche 10-11 décembre 2026"
   },
   {
    "a": "philippe",
    "b": "le pen",
-   "va": 43.5,
-   "vb": 56.5,
+   "va": 43.4,
+   "vb": 56.6,
    "n": 5,
-   "last": "Elabe 10-11 décembre 2026"
+   "last": "Elabe pour BFM TV et La Tribune Dimanche 10-11 décembre 2026"
   },
   {
    "a": "retailleau",
@@ -121,7 +121,7 @@
    "va": 42.0,
    "vb": 58.0,
    "n": 4,
-   "last": "Ifop 27-30 novembre 2026"
+   "last": "Ifop pour LCI, Le Figaro et Sud Radio 27-30 novembre 2026"
   },
   {
    "a": "melenchon",
@@ -129,39 +129,39 @@
    "va": 37.3,
    "vb": 62.7,
    "n": 3,
-   "last": "YouGov 12-17 novembre 2026"
+   "last": "YouGov pour Le HuffPost 12-17 novembre 2026"
   },
   {
    "a": "attal",
    "b": "bardella",
-   "va": 46.0,
-   "vb": 54.0,
-   "n": 4,
-   "last": "Harris 25-27 mai 2026"
+   "va": 45.5,
+   "vb": 54.5,
+   "n": 2,
+   "last": "Harris pour M6 et RTL 25-27 mai 2026"
   },
   {
    "a": "glucksmann",
    "b": "bardella",
-   "va": 41.8,
-   "vb": 58.2,
-   "n": 2,
-   "last": "Elabe 25-27 mars 2026"
+   "va": 41.5,
+   "vb": 58.5,
+   "n": 1,
+   "last": "Elabe pour BFM TV et La Tribune Dimanche 25-27 mars 2026"
   },
   {
    "a": "melenchon",
    "b": "bardella",
-   "va": 29.9,
-   "vb": 70.1,
-   "n": 4,
-   "last": "Harris 25-27 mai 2026"
+   "va": 31.2,
+   "vb": 68.8,
+   "n": 3,
+   "last": "Harris pour M6 et RTL 25-27 mai 2026"
   },
   {
    "a": "philippe",
    "b": "bardella",
-   "va": 48.9,
-   "vb": 51.1,
-   "n": 5,
-   "last": "Harris 25-27 mai 2026"
+   "va": 49.2,
+   "vb": 50.8,
+   "n": 3,
+   "last": "Harris pour M6 et RTL 25-27 mai 2026"
   },
   {
    "a": "retailleau",
@@ -169,7 +169,7 @@
    "va": 44.5,
    "vb": 55.5,
    "n": 2,
-   "last": "Elabe 25-27 mars 2026"
+   "last": "Elabe pour BFM TV et La Tribune Dimanche 25-27 mars 2026"
   }
  ],
  "events": [
@@ -283,7 +283,7 @@
   },
   {
    "d": "2026-12-13",
-   "t": "Marine Tondelier, secrétaire nationale des Écologistes (LE), retire sa candidature et se rallie à Jean-Luc Mélenchon, à la suite de l'approbation de l'accord avec la France insoumise (LFI) par les militants écologistes (13 décembre 2026)."
+   "t": "Marine Tondelier, secrétaire nationale des Écologistes (LE), retire sa candidature en faveur de Jean-Luc Mélenchon, suite à l'accord avec La France insoumise (LFI), approuvé par les militants écologistes (13 décembre 2026)."
   }
  ]
 }
