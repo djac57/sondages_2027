@@ -1,26 +1,22 @@
 {
- "fetched": "2026-12-15",
+ "fetched": "2026-12-16",
  "n_polls": 8,
  "polls": {
-  "arthaud": 0.75,
-  "melenchon": 17.47,
+  "melenchon": 17.62,
   "roussel": 1.66,
-  "tondelier": 1.5,
-  "glucksmann": 9.88,
-  "attal": 3.72,
-  "philippe": 7.47,
-  "villepin": 2.06,
-  "retailleau": 3.59,
-  "lisnard": 13.38,
-  "dupont-aignan": 1.66,
-  "le pen": 31.53,
-  "zemmour": 3.03
+  "glucksmann": 10.12,
+  "attal": 3.47,
+  "philippe": 7.22,
+  "villepin": 2.22,
+  "retailleau": 3.47,
+  "lisnard": 14.31,
+  "dupont-aignan": 1.62,
+  "le pen": 31.72,
+  "zemmour": 2.91
  },
  "n": {
-  "arthaud": 8,
   "melenchon": 8,
   "roussel": 8,
-  "tondelier": 8,
   "glucksmann": 8,
   "attal": 8,
   "philippe": 8,
@@ -33,6 +29,10 @@
  },
  "method": "hypothèse de casting commune à tous les sondages retenus",
  "used": [
+  {
+   "sondeur": "OpinionWay pour CNews",
+   "date": "14-15 décembre"
+  },
   {
    "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "date": "10-11 décembre"
@@ -60,10 +60,6 @@
   {
    "sondeur": "Cluster 17 pour Politico",
    "date": "24-26 novembre"
-  },
-  {
-   "sondeur": "Harris pour M6, RTL et L'Express",
-   "date": "18-19 novembre"
   }
  ],
  "duels": [
@@ -78,10 +74,10 @@
   {
    "a": "glucksmann",
    "b": "le pen",
-   "va": 42.6,
-   "vb": 57.4,
+   "va": 43.2,
+   "vb": 56.8,
    "n": 5,
-   "last": "Elabe pour BFM TV et La Tribune Dimanche 10-11 décembre 2026"
+   "last": "OpinonWay pour CNews 14-15 décembre 2026"
   },
   {
    "a": "hollande",
@@ -94,18 +90,18 @@
   {
    "a": "lisnard",
    "b": "le pen",
-   "va": 48.5,
-   "vb": 51.5,
+   "va": 49.7,
+   "vb": 50.3,
    "n": 5,
-   "last": "Elabe pour BFM TV et La Tribune Dimanche 10-11 décembre 2026"
+   "last": "OpinonWay pour CNews 14-15 décembre 2026"
   },
   {
    "a": "melenchon",
    "b": "le pen",
-   "va": 31.9,
-   "vb": 68.1,
+   "va": 32.1,
+   "vb": 67.9,
    "n": 5,
-   "last": "Elabe pour BFM TV et La Tribune Dimanche 10-11 décembre 2026"
+   "last": "OpinonWay pour CNews 14-15 décembre 2026"
   },
   {
    "a": "philippe",
