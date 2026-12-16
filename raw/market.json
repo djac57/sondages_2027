@@ -1,13 +1,13 @@
 {
  "fetched": "2026-12-16",
- "volume": 206046494.458263,
+ "volume": 206666397.31541,
  "candidates": {
   "le pen": {
-   "mkt": 43.95,
+   "mkt": 43.25,
    "d30": null
   },
   "bardella": {
-   "mkt": 1.55,
+   "mkt": 1.65,
    "d30": null
   },
   "zemmour": {
@@ -15,15 +15,15 @@
    "d30": null
   },
   "philippe": {
-   "mkt": 2.3,
+   "mkt": 2.45,
    "d30": null
   },
   "lisnard": {
-   "mkt": 35.95,
+   "mkt": 35.75,
    "d30": null
   },
   "attal": {
-   "mkt": 0.4,
+   "mkt": 0.25,
    "d30": null
   },
   "retailleau": {
@@ -31,15 +31,15 @@
    "d30": null
   },
   "hollande": {
-   "mkt": 3.15,
+   "mkt": 3.4,
    "d30": null
   },
   "glucksmann": {
-   "mkt": 2.35,
+   "mkt": 2.25,
    "d30": null
   },
   "melenchon": {
-   "mkt": 10.5,
+   "mkt": 9.5,
    "d30": null
   },
   "tondelier": {
@@ -63,7 +63,7 @@
    "d30": null
   },
   "lagarde": {
-   "mkt": 0.25,
+   "mkt": 0.35,
    "d30": null
   }
  }
