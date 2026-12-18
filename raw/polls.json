@@ -1,33 +1,33 @@
 {
- "fetched": "2026-12-17",
- "n_polls": 8,
+ "fetched": "2026-12-18",
+ "n_polls": 5,
  "polls": {
-  "arthaud": 0.84,
-  "melenchon": 16.81,
-  "roussel": 1.84,
-  "glucksmann": 10.38,
-  "attal": 3.72,
-  "philippe": 6.75,
-  "villepin": 2.03,
-  "retailleau": 3.25,
-  "lisnard": 14.69,
-  "dupont-aignan": 1.66,
-  "le pen": 32.0,
-  "zemmour": 3.12
+  "arthaud": 0.85,
+  "melenchon": 17.05,
+  "roussel": 1.8,
+  "glucksmann": 11.0,
+  "attal": 3.5,
+  "philippe": 6.2,
+  "villepin": 1.85,
+  "retailleau": 3.0,
+  "lisnard": 15.9,
+  "dupont-aignan": 1.75,
+  "le pen": 31.1,
+  "zemmour": 3.4
  },
  "n": {
-  "arthaud": 8,
-  "melenchon": 8,
-  "roussel": 8,
-  "glucksmann": 8,
-  "attal": 8,
-  "philippe": 8,
-  "villepin": 8,
-  "retailleau": 8,
-  "lisnard": 8,
-  "dupont-aignan": 8,
-  "le pen": 8,
-  "zemmour": 8
+  "arthaud": 5,
+  "melenchon": 5,
+  "roussel": 5,
+  "glucksmann": 5,
+  "attal": 5,
+  "philippe": 5,
+  "villepin": 5,
+  "retailleau": 5,
+  "lisnard": 5,
+  "dupont-aignan": 5,
+  "le pen": 5,
+  "zemmour": 5
  },
  "method": "hypothèse de casting commune à tous les sondages retenus",
  "used": [
@@ -50,18 +50,6 @@
   {
    "sondeur": "Harris pour M6, RTL et L'Express",
    "date": "2-3 décembre"
-  },
-  {
-   "sondeur": "Ifop pour LCI, Le Figaro et Sud Radio",
-   "date": "27-30 novembre"
-  },
-  {
-   "sondeur": "OpinionWay pour RCF et La Vie",
-   "date": "25-26 novembre"
-  },
-  {
-   "sondeur": "OpinionWay pour CNews",
-   "date": "25-26 novembre"
   }
  ],
  "duels": [
