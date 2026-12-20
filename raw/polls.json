@@ -1,36 +1,40 @@
 {
- "fetched": "2026-12-19",
- "n_polls": 5,
+ "fetched": "2026-12-20",
+ "n_polls": 6,
  "polls": {
-  "arthaud": 0.85,
-  "melenchon": 17.05,
-  "roussel": 1.8,
-  "glucksmann": 11.0,
-  "attal": 3.5,
-  "philippe": 6.2,
-  "villepin": 1.85,
+  "arthaud": 0.88,
+  "melenchon": 17.38,
+  "roussel": 1.67,
+  "glucksmann": 10.83,
+  "attal": 3.75,
+  "philippe": 6.17,
+  "villepin": 1.88,
   "retailleau": 3.0,
-  "lisnard": 15.9,
-  "dupont-aignan": 1.75,
-  "le pen": 31.1,
-  "zemmour": 3.4
+  "lisnard": 16.08,
+  "dupont-aignan": 1.62,
+  "le pen": 31.08,
+  "zemmour": 3.33
  },
  "n": {
-  "arthaud": 5,
-  "melenchon": 5,
-  "roussel": 5,
-  "glucksmann": 5,
-  "attal": 5,
-  "philippe": 5,
-  "villepin": 5,
-  "retailleau": 5,
-  "lisnard": 5,
-  "dupont-aignan": 5,
-  "le pen": 5,
-  "zemmour": 5
+  "arthaud": 6,
+  "melenchon": 6,
+  "roussel": 6,
+  "glucksmann": 6,
+  "attal": 6,
+  "philippe": 6,
+  "villepin": 6,
+  "retailleau": 6,
+  "lisnard": 6,
+  "dupont-aignan": 6,
+  "le pen": 6,
+  "zemmour": 6
  },
  "method": "hypothèse de casting commune à tous les sondages retenus",
  "used": [
+  {
+   "sondeur": "Harris pour M6, RTL et L'Express",
+   "date": "15-17 décembre"
+  },
   {
    "sondeur": "Ifop pour LCI, Le Figaro et Sud Radio",
    "date": "14-16 décembre"
@@ -83,15 +87,15 @@
    "va": 49.5,
    "vb": 50.5,
    "n": 5,
-   "last": "Ifop pour LCI, Le Figaro et Sud Radio 14-16 décembre 2026"
+   "last": "Harris pour M6, RTL et L'Express 15-17 décembre 2026"
   },
   {
    "a": "melenchon",
    "b": "le pen",
-   "va": 32.9,
-   "vb": 67.1,
+   "va": 33.1,
+   "vb": 66.9,
    "n": 5,
-   "last": "Ifop pour LCI, Le Figaro et Sud Radio 14-16 décembre 2026"
+   "last": "Harris pour M6, RTL et L'Express 15-17 décembre 2026"
   },
   {
    "a": "philippe",
