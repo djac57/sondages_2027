@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-25",
+ "fetched": "2026-12-26",
  "n_polls": 6,
  "polls": {
   "arthaud": 0.88,
@@ -180,14 +180,6 @@
    "t": "Philippe Poutou renonce à briguer une quatrième candidature à l'élection présidentielle française (10 avril 2025)."
   },
   {
-   "d": "2025-05-18",
-   "t": "Bruno Retailleau est élu président des Républicains (18 mai 2025)."
-  },
-  {
-   "d": "2025-06-06",
-   "t": "Olivier Faure est réélu premier secrétaire du Parti socialiste (6 juin 2025)."
-  },
-  {
    "d": "2025-09-08",
    "t": "Le gouvernement Bayrou tombe après la non-confiance de l'Assemblée Nationale (8 septembre 2025)."
   },
@@ -260,12 +252,12 @@
    "t": "Raphaël Glucksmann, président de Place publique (PP), remporte la primaire socialiste (11 octobre 2026)."
   },
   {
-   "d": "2026-11-16",
-   "t": "Débat présidentiel rassemblant 5 candidats : Attal, Glucksmann, Le Pen, Mélenchon, Retailleau (16 novembre 2026)."
+   "d": "2026-11-09",
+   "t": "Teddy Riner annonce sa candidature (9 novembre 2026)."
   },
   {
    "d": "2026-11-20",
-   "t": "Dominique de Villepin, président de La France humaniste, officialise sa candidature (20 novembre 2026)."
+   "t": "Dominique de Villepin, président de La France humaniste (LFH), officialise sa candidature (20 novembre 2026)."
   },
   {
    "d": "2026-11-21",
