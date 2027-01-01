@@ -1,6 +1,6 @@
 {
- "fetched": "2026-12-31",
- "volume": 215447166.129705,
+ "fetched": "2027-01-01",
+ "volume": 215730114.48587,
  "candidates": {
   "le pen": {
    "mkt": 48.35,
@@ -15,11 +15,11 @@
    "d30": null
   },
   "philippe": {
-   "mkt": 1.25,
+   "mkt": 1.15,
    "d30": null
   },
   "lisnard": {
-   "mkt": 29.55,
+   "mkt": 29.15,
    "d30": null
   },
   "attal": {
@@ -27,11 +27,11 @@
    "d30": null
   },
   "retailleau": {
-   "mkt": 0.1,
+   "mkt": 0.15,
    "d30": null
   },
   "hollande": {
-   "mkt": 6.0,
+   "mkt": 5.4,
    "d30": null
   },
   "glucksmann": {
@@ -63,7 +63,7 @@
    "d30": null
   },
   "lagarde": {
-   "mkt": 0.45,
+   "mkt": 0.9,
    "d30": null
   },
   "arthaud": {
